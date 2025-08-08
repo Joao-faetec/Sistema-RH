@@ -1,7 +1,7 @@
 # 📁 Sistema de RH 
 - Sistema de RH simples criado por mim e pelo Jan, com o objetivo de praticar conceitos de frontend, banco de dados e estruturação de um site mais completo.
 
-## Segue nosso relatório pessoal
+## 📝 Segue nosso relatório pessoal
 Relatório - Passo a passo para abrir página web com XAMPP e MySQL
 
 1º Instalar o XAMPP no computador, caso ainda não esteja instalado.
