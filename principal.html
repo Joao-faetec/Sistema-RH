@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tela Principal - RH</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container-principal">
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <h2>RH Empresa</h2>
+      </div>
+      <ul class="menu">
+        <li class="menu-item active">Dashboard</li>
+        <li class="menu-item">Funcionários</li>
+        <li class="menu-item">Vagas</li>
+        <li class="menu-item">Folha de Pagamento</li>
+        <li class="menu-item">Relatórios</li>
+        <li class="menu-item">Configurações</li>
+      </ul>
+      <button class="btn-logout" onclick="logout()">Sair</button>
+    </nav>
+
+    <main class="main-content">
+      <header>
+        <h1>Dashboard RH</h1>
+        <p>Bem-vindo, <span id="nomeUsuario">Usuário</span></p>
+      </header>
+
+      <section class="cards">
+        <div class="card">
+          <h3>Funcionários Ativos</h3>
+          <p class="numero">125</p>
+        </div>
+        <div class="card">
+          <h3>Vagas Abertas</h3>
+          <p class="numero">7</p>
+        </div>
+        <div class="card">
+          <h3>Folha de Pagamento</h3>
+          <p class="numero">R$ 75.340,00</p>
+        </div>
+        <div class="card">
+          <h3>Notificações</h3>
+          <p class="numero">3</p>
+        </div>
+      </section>
+
+      <section class="lista-funcionarios">
+        <h2>Últimos Funcionários Cadastrados</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Departamento</th>
+              <th>Cargo</th>
+              <th>Data de Admissão</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Ana Silva</td><td>Financeiro</td><td>Analista</td><td>15/03/2024</td></tr>
+            <tr><td>Lucas Souza</td><td>TI</td><td>Desenvolvedor</td><td>10/05/2024</td></tr>
+            <tr><td>Mariana Costa</td><td>RH</td><td>Assistente</td><td>20/06/2024</td></tr>
+            <tr><td>João Pereira</td><td>Marketing</td><td>Coordenador</td><td>02/04/2024</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <script src="principal.js"></script>
+</body>
+</html>
